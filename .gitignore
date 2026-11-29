@@ -1,0 +1,12 @@
+/vendor/
+/.phpunit.result.cache
+/.phpunit.cache/
+/var/
+/composer.pharvar/*
+!var/.gitkeep
+etc/qa/vale/**
+!etc/qa/vale/styles/
+!etc/qa/vale/styles/config/
+!etc/qa/vale/styles/config/vocabularies/
+!etc/qa/vale/styles/config/vocabularies/WyriHaximus/
+!etc/qa/vale/styles/config/vocabularies/WyriHaximus/accept.txt

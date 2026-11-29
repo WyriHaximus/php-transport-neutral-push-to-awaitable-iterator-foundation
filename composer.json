@@ -1,0 +1,47 @@
+{
+    "name": "wyrihaximus/react-transport-neutral-push-to-awaitable-iterator-foundation",
+    "description": "A transport-neutral foundation for push-based sources exposed as awaitable iterables",
+    "license": "MIT",
+    "type": "library",
+    "require": {
+        "php": "^8.4",
+        "react/async": "^4.2",
+        "react/promise": "^3.1"
+    },
+    "require-dev": {
+        "wyrihaximus/async-test-utilities": "^14.8.0",
+        "wyrihaximus/makefiles": "^0.16.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "WyriHaximus\\React\\TransportNeutralPushToAwaitableIteratorFoundation\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "WyriHaximus\\React\\TransportNeutralPushToAwaitableIteratorFoundation\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true,
+            "ergebnis/composer-normalize": true,
+            "infection/extension-installer": true,
+            "phpstan/extension-installer": true,
+            "wyrihaximus/makefiles": true,
+            "wyrihaximus/test-utilities": true
+        },
+        "platform": {
+            "php": "8.4.13"
+        },
+        "sort-packages": true
+    },
+    "scripts": {
+        "post-install-cmd": [
+            "make on-install-or-update || true"
+        ],
+        "post-update-cmd": [
+            "make on-install-or-update || true"
+        ]
+    }
+}
